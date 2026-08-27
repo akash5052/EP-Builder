@@ -1,0 +1,23 @@
+# Dependencies
+editor/node_modules/
+
+# Build
+editor/dist/
+assets/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Package
+*.zip
+
+# Secrets — never commit API keys
+local-config.php
