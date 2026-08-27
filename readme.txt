@@ -151,7 +151,7 @@ Privacy Policy: [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
 
 = Source code =
 
-Compiled editor assets are shipped in `assets/build/`. The React/TypeScript source is included in the `editor/` directory of this plugin.
+The public repository is [EP-Builder on GitHub](https://github.com/akash5052/EP-Builder). Compiled editor assets are shipped in `assets/build/`. The React/TypeScript source is included in the `editor/` directory of this plugin.
 
 == Installation ==
 
@@ -201,5 +201,6 @@ Initial public release.
 
 == Development ==
 
+Repository: https://github.com/akash5052/EP-Builder
 Editor UI source: `editor/` (build with `npm install && npm run build` inside that folder).
 Packaging helper: `./package.sh` (development only; not required on production sites).

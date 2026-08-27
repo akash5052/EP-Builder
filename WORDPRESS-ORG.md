@@ -28,7 +28,7 @@ Upload **`ep-builder.zip`** (plugin root folder inside the zip must be `ep-build
 | Tracking opt-in | Off until enabled |
 | AI opt-in | Off by default; needs user keys |
 | No locked / trialware features | Visual builder is fully usable; no Pro gates |
-| Human-readable source for built JS | Link + `editor/` in [github.com/ep-builder/ep-builder](https://github.com/ep-builder/ep-builder) |
+| Human-readable source for built JS | Link + `editor/` in [github.com/akash5052/EP-Builder](https://github.com/akash5052/EP-Builder) |
 | Stable version | `1.0.0` |
 
 ## After approval (SVN)
